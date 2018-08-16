@@ -2,8 +2,7 @@
 Welcome to the gganimate wiki. This place will be used to describe the animation grammar and how it is implemented in gganimate as well as showcase examples to get you going.
 
 ## The Grammar
-
-TBD
+- [Transitions](https://github.com/thomasp85/gganimate/wiki/Transitions)
 
 ## Examples
 
