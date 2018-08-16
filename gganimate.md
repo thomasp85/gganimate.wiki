@@ -1,0 +1,9 @@
+Welcome to the gganimate wiki. This place will be used to describe the animation grammar and how it is implemented in gganimate as well as showcase examples to get you going.
+
+## The Grammar
+
+TBD
+
+## Examples
+
+> If you have made an animation and want it showcased on this wiki, please open an issue with a "wiki: " prefix (e.g. "wiki: animating bird migration") with the content of the example. At a minimum it should contain the code necessary to generate the animation along with the animation itself, but adding text describing the thought process etc. is encouraged.
