@@ -7,3 +7,4 @@
 
 **Examples**
 - [Gapminder](https://github.com/thomasp85/gganimate/wiki/Gapminder)
+- [Optical Illusion](https://github.com/thomasp85/gganimate/wiki/Optical-Illusion)
