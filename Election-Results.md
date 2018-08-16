@@ -1,4 +1,5 @@
 # Election Results of the German Bundestagwahl by Gender
+*submitted by [holnburger](https://github.com/holnburger)*
 
 With ggplot2 and gganimate we're able to animate the outcome of the German federal elections since 1957 by gender. We also want to illustrate our plot as close as possible to design of the German [Tagesschau](https://wahl.tagesschau.de/wahlen/2017-09-24-BT-DE/index.shtml). Our goal is to have an appealing visualization of the differences between the electoral choices of men and women. 
 
