@@ -1,4 +1,4 @@
-# ‘Luminance-gradient-dependent lightness illusion’
+# Luminance-gradient-dependent lightness illusion
 
 _submitted by [Colin Fay](https://github.com/ColinFay)_
 
