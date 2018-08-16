@@ -10,7 +10,8 @@ Welcome to the gganimate wiki. This place will be used to describe the animation
 
 ## Examples
 
-> If you have made an animation and want it showcased on this wiki, please open an issue with a "wiki: " prefix (e.g. "wiki: animating bird migration") with the content of the example. At a minimum it should contain the code necessary to generate the animation along with the animation itself, but adding text describing the thought process etc. is encouraged.
+> If you have made an animation and want it showcased on this wiki, please open an issue with a "wiki: " prefix (e.g. "wiki: animating bird migration") with the content of the example. At a minimum it should contain the code necessary to generate the animation along with the animation itself, but adding text describing the thought process etc. is encouraged. (see e.g. [#136](https://github.com/thomasp85/gganimate/issues/136) for an example of an accepted wiki entry
 
 - [Gapminder](https://github.com/thomasp85/gganimate/wiki/Gapminder)
 - [Optical Illusion](https://github.com/thomasp85/gganimate/wiki/Optical-Illusion)
+- [Election Results](https://github.com/thomasp85/gganimate/wiki/Election-Results)
