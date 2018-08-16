@@ -1,0 +1,1 @@
+Install gganimate using `devtools::install_github('thomasp85/gganimate')`
