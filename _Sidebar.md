@@ -3,6 +3,7 @@
 - [Views](https://github.com/thomasp85/gganimate/wiki/Views)
 - [Shadows](https://github.com/thomasp85/gganimate/wiki/Shadows)
 - [Easing](https://github.com/thomasp85/gganimate/wiki/Easing)
+- [Enter and Exit](https://github.com/thomasp85/gganimate/wiki/Enter-and--Exit)
 
 **Examples**
 - [Gapminder](https://github.com/thomasp85/gganimate/wiki/Gapminder)
