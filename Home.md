@@ -8,3 +8,5 @@ TBD
 ## Examples
 
 > If you have made an animation and want it showcased on this wiki, please open an issue with a "wiki: " prefix (e.g. "wiki: animating bird migration") with the content of the example. At a minimum it should contain the code necessary to generate the animation along with the animation itself, but adding text describing the thought process etc. is encouraged.
+
+- [Gapminder](https://github.com/thomasp85/gganimate/wiki/Gapminder)
