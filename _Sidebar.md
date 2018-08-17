@@ -10,3 +10,4 @@
 - [Optical Illusion](https://github.com/thomasp85/gganimate/wiki/Optical-Illusion)
 - [Election Results](https://github.com/thomasp85/gganimate/wiki/Election-Results)
 - [Animation Composition](https://github.com/thomasp85/gganimate/wiki/Animation-Composition)
+- [Moving Hawaii and Alaska](https://github.com/thomasp85/gganimate/wiki/Moving-Hawaii-and-Alaksa)
