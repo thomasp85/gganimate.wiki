@@ -15,3 +15,4 @@ Welcome to the gganimate wiki. This place will be used to describe the animation
 - [Gapminder](https://github.com/thomasp85/gganimate/wiki/Gapminder)
 - [Optical Illusion](https://github.com/thomasp85/gganimate/wiki/Optical-Illusion)
 - [Election Results](https://github.com/thomasp85/gganimate/wiki/Election-Results)
+- [Animation Composition](https://github.com/thomasp85/gganimate/wiki/Animation-Composition)
