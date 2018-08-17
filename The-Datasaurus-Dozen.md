@@ -1,5 +1,5 @@
 # The Datasaurus Dozen
-*submitted by (Tom Westlake)[https://github.com/tomwestlake121]*
+*submitted by [Tom Westlake](https://github.com/tomwestlake121)*
 
 The Datasaurus Dozen is a playful twist on Anscombe's Quartet.  A group of twelve datasets, with nigh-identical summary statistics, yet when plotted on a graph they prove to be distinctly dissimilar.
 
