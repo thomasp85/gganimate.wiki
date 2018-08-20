@@ -1,4 +1,3 @@
-# The Datasaurus Dozen
 *submitted by [Tom Westlake](https://github.com/tomwestlake121)*
 
 The Datasaurus Dozen is a playful twist on Anscombe's Quartet.  A group of twelve datasets, with nigh-identical summary statistics, yet when plotted on a graph they prove to be distinctly dissimilar.
@@ -17,3 +16,6 @@ ggplot(datasaurus_dozen, aes(x=x, y=y))+
   transition_states(dataset, 3, 1)
 ```
 ![datasaurus](https://user-images.githubusercontent.com/28370599/44246283-4276fb80-a1d5-11e8-9a91-881b78f3884b.gif)
+
+## Source
+[Reanimating the Datasaurus](https://r-mageddon.netlify.com/post/reanimating-the-datasaurus/)
