@@ -12,3 +12,4 @@
 - [Animation Composition](https://github.com/thomasp85/gganimate/wiki/Animation-Composition)
 - [Moving Hawaii and Alaska](https://github.com/thomasp85/gganimate/wiki/Moving-Hawaii-and-Alaksa)
 - [Datasaurus Dozen](https://github.com/thomasp85/gganimate/wiki/The-Datasaurus-Dozen)
+- [Football Draft Order](https://github.com/thomasp85/gganimate/wiki/Football-Draft-Order)
