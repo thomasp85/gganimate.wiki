@@ -13,3 +13,4 @@
 - [Moving Hawaii and Alaska](https://github.com/thomasp85/gganimate/wiki/Moving-Hawaii-and-Alaksa)
 - [Datasaurus Dozen](https://github.com/thomasp85/gganimate/wiki/The-Datasaurus-Dozen)
 - [Football Draft Order](https://github.com/thomasp85/gganimate/wiki/Football-Draft-Order)
+- [World Cup Goal](https://github.com/thomasp85/gganimate/wiki/World-Cup-Goal-Animation)
