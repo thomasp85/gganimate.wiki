@@ -9,6 +9,7 @@
 - [Gapminder](https://github.com/thomasp85/gganimate/wiki/Gapminder)
 - [Optical Illusion](https://github.com/thomasp85/gganimate/wiki/Optical-Illusion)
 - [Election Results](https://github.com/thomasp85/gganimate/wiki/Election-Results)
+- [Voter Turnout](https://github.com/thomasp85/gganimate/wiki/Voter-Turnout-in-German-Federal-Elections)
 - [Animation Composition](https://github.com/thomasp85/gganimate/wiki/Animation-Composition)
 - [Moving Hawaii and Alaska](https://github.com/thomasp85/gganimate/wiki/Moving-Hawaii-and-Alaksa)
 - [Datasaurus Dozen](https://github.com/thomasp85/gganimate/wiki/The-Datasaurus-Dozen)
