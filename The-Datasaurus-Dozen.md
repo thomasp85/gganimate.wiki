@@ -13,7 +13,8 @@ library(gganimate)
 ggplot(datasaurus_dozen, aes(x=x, y=y))+
   geom_point()+
   theme_minimal() +
-  transition_states(dataset, 3, 1)
+  transition_states(dataset, 3, 1) + 
+  ease_aes('cubic-in-out')
 ```
 ![datasaurus](https://user-images.githubusercontent.com/28370599/44246283-4276fb80-a1d5-11e8-9a91-881b78f3884b.gif)
 
