@@ -18,8 +18,7 @@ ggplot(gapminder, aes(gdpPercap, lifeExp, size = pop, colour = country)) +
   facet_wrap(~continent) +
   theme(legend.position = 'none') +
   labs(title = 'Year: {frame_time}', x = 'GDP per capita', y = 'life expectancy') +
-  transition_time(year) +
-  ease_aes('linear')
+  transition_time(year)
 ```
 
 ![](https://user-images.githubusercontent.com/1775316/41059597-52ff5d66-69cd-11e8-99ad-d5dfa8d2a332.gif)
