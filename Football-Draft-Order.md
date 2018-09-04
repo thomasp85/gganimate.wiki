@@ -44,7 +44,6 @@ ggplot(df, aes(x = player, y = totalScore)) +
          x = "Entity",
          caption = "Random walk simulated for 20 iterations") +
     transition_states(ite, transition_length = 1, state_length = 1, wrap = FALSE) +
-    ease_aes('linear') +
     shadow_wake(wake_length = .1, wrap = FALSE)
 ```
 
