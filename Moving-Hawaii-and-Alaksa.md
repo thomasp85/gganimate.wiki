@@ -110,7 +110,8 @@ ggplot(x, aes(group = fips_state)) +
     ymin = c(bb2$ymin, bb2$ymin, bb2$ymin, bb2$ymin),
     xmax = c(bb1$xmax, bb1$xmax, bb1$xmax, bb2$xmax),
     ymax = c(bb1$ymax, bb1$ymax, bb1$ymax, bb2$ymax)
-  )
+  ) + 
+  ease_aes('cubic-in-out')
 ```
 ![alaksahawaii](https://user-images.githubusercontent.com/4210929/44226624-2f711680-a156-11e8-9776-598396a91032.gif)
 
