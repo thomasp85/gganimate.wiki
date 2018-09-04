@@ -33,15 +33,14 @@ turnout <- tibble(year = c(2002, 2002, 2002, 2002, 2002, 2002, 2002,
 
 ## The Code
 ```r
-wanim <- ggplot(turnout, aes(group, percent))+
-  geom_bar(stat="identity")+
-  geom_line(aes(x=as.numeric(factor(group)),col=factor(year)), size=1)+
-  scale_colour_discrete("year")+
-  theme_minimal()+
-  scale_x_discrete("age group")+
-  transition_time(year)+
-  labs(title="{if(frame_time<=2017) round(frame_time) else 2017}")+
-  ease_aes('linear')+
+wanim <- ggplot(turnout, aes(group, percent)) +
+  geom_bar(stat = "identity") +
+  geom_line(aes(x = as.numeric(factor(group)), col = factor(year)), size = 1) +
+  scale_colour_discrete("year") +
+  theme_minimal() +
+  scale_x_discrete("age group") +
+  transition_time(year) +
+  labs(title="{if(frame_time <= 2017) round(frame_time) else 2017}") +
   shadow_mark(exclude_layer = 1)
 
 animate(wanim, nframes = 150, fps = 10, width = 600, height = 600,
