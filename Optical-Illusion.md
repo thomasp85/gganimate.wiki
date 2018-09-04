@@ -36,8 +36,7 @@ ggplot() +
   ) +
   ylim(c(1, 8)) +
   theme_nothing() +
-  transition_time(t) +
-  ease_aes("linear")
+  transition_time(t)
 ```
 
 ![](https://rtask.thinkr.fr/wp-content/uploads/lightness_illustion.gif)
