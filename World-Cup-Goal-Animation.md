@@ -113,8 +113,7 @@ ggplot(pass_data) +
     time, 
     transition_length = 0.5, 
     state_length = 0.0001,
-    wrap = FALSE) +
-  ease_aes("linear")
+    wrap = FALSE)
 
 ```
 
