@@ -5,6 +5,8 @@
 - [Easing](https://github.com/thomasp85/gganimate/wiki/Easing)
 - [Enter and Exit](https://github.com/thomasp85/gganimate/wiki/Enter-and--Exit)
 
+- [Rendering](https://github.com/thomasp85/gganimate/wiki/Rendering)
+
 **Examples**
 - [Gapminder](https://github.com/thomasp85/gganimate/wiki/Gapminder)
 - [Temperature Time Series](https://github.com/thomasp85/gganimate/wiki/Temperature-time-series)
