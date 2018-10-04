@@ -16,3 +16,4 @@
 - [Datasaurus Dozen](https://github.com/thomasp85/gganimate/wiki/The-Datasaurus-Dozen)
 - [Football Draft Order](https://github.com/thomasp85/gganimate/wiki/Football-Draft-Order)
 - [World Cup Goal](https://github.com/thomasp85/gganimate/wiki/World-Cup-Goal-Animation)
+- [Animate Hurricane Tracks](https://github.com/thomasp85/gganimate/wiki/Animated-maps-to-track-hurricane-or-typhoons)
