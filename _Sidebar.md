@@ -5,7 +5,7 @@
 - [Easing](https://github.com/thomasp85/gganimate/wiki/Easing)
 - [Enter and Exit](https://github.com/thomasp85/gganimate/wiki/Enter-and--Exit)
 
-  
+**Misc**
 - [Rendering](https://github.com/thomasp85/gganimate/wiki/Rendering)
 
 **Examples**
