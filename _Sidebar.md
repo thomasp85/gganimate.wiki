@@ -4,6 +4,7 @@
 - [Shadows](https://github.com/thomasp85/gganimate/wiki/Shadows)
 - [Easing](https://github.com/thomasp85/gganimate/wiki/Easing)
 - [Enter and Exit](https://github.com/thomasp85/gganimate/wiki/Enter-and--Exit)
+
   
 - [Rendering](https://github.com/thomasp85/gganimate/wiki/Rendering)
 
