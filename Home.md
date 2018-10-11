@@ -17,6 +17,7 @@ Welcome to the gganimate wiki. This place will be used to describe the animation
 
 - [Gapminder](https://github.com/thomasp85/gganimate/wiki/Gapminder)
 - [Temperature Time Series](https://github.com/thomasp85/gganimate/wiki/Temperature-time-series)
+- [Object Permanence](https://github.com/thomasp85/gganimate/wiki/Object-permanence:-Which-data-points-describe-the-same-object%3F)
 - [Optical Illusion](https://github.com/thomasp85/gganimate/wiki/Optical-Illusion)
 - [Election Results](https://github.com/thomasp85/gganimate/wiki/Election-Results)
 - [Voter Turnout](https://github.com/thomasp85/gganimate/wiki/Voter-Turnout-in-German-Federal-Elections)
