@@ -19,7 +19,7 @@ ggplot(airq, aes(Day, Temp, group = Month)) +
   geom_segment(aes(xend = 31, yend = Temp), linetype = 2, colour = 'grey') + 
   geom_point(size = 2) + 
   geom_text(aes(x = 31.1, label = Month), hjust = 0) + 
-  transition_reveal(Month, Day) + 
+  transition_reveal(Day) + 
   coord_cartesian(clip = 'off') + 
   labs(title = 'Temperature in New York', y = 'Temperature (°F)') + 
   theme_minimal() + 
