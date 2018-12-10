@@ -137,14 +137,13 @@ dtc <- data.frame(x =    c(1,   2,   2,    1),
                   id =   c("a", "a", "b",  "b"),
                   time = c(1,   2,   2.1,  3.1),
                   element = paste0("e",1:4))
-(gg4 <- ggplot(dtc, aes(x,y,label=element,col=element)) +
+(gg4 <- ggplot(dtc, aes(x,y,label=element,col=element, group = id)) +
     geom_point(size=20, show.legend = F) +
     geom_text(size=10, show.legend = F, col="black") +
     theme_void()+
     coord_equal()+
     labs(title="Time {round(frame_time,2)}")+
-    transition_components(id=id,
-                          time=time,
+    transition_components(time=time,
                           enter_length = .2,
                           exit_length = .2,
                           range=c(0,6))+
