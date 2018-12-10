@@ -38,7 +38,7 @@ The author drew an animated tracking map using *gganimate*. In the subtitle of t
           subtitle = "Time:{frame_time}",
           x = "Long", y = "Lat", 
           caption = "Data Source: jswater.jiangsu.gov.cn")+
-      transition_reveal(1,time)+
+      transition_reveal(time)+
       NULL
 
 ![doksuri_tracking](https://user-images.githubusercontent.com/32007394/45713010-daad2b00-bb5b-11e8-8a5b-335e373541e6.gif)
